@@ -1,0 +1,41 @@
+{
+  "name": "eventhub",
+  "version": "1.0.0",
+  "description": "A secure event management and ticket booking REST API built with Node.js, TypeScript, Express and MongoDB.",
+  "keywords": [
+    "eventhub",
+    "events",
+    "ticket-booking",
+    "mongodb",
+    "typescript"
+  ],
+  "license": "ISC",
+  "author": "Chima Emmanuel",
+  "type": "commonjs",
+  "main": "dist/server.ts",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
