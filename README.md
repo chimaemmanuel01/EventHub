@@ -119,7 +119,7 @@ npm start
 ## User Roles and Permissions
 
 | Role | Permissions |
-
+|---|---|
 | Admin | Approve/reject events and manage user roles |
 | Organizer | Create and manage own events, view bookings, verify tickets |
 | Attendee | Browse approved events, book tickets, view own bookings |
@@ -131,14 +131,14 @@ New registrations receive the attendee role by default. An administrator must pr
 ### Authentication
 
 | Method | Endpoint | Access |
-
+|---|---|---|
 | POST | `/api/auth/register` | Public |
 | POST | `/api/auth/login` | Public |
 
 ### Events
 
 | Method | Endpoint | Access |
-
+|---|---|---|
 | GET | `/api/events` | Public |
 | GET | `/api/events/:id` | Public |
 | POST | `/api/events` | Organizer |
@@ -149,8 +149,8 @@ New events require administrator approval before becoming publicly available.
 
 ### Administration
 
-| Method |       Endpoint |         Access |
-
+| Method | Endpoint | Access |
+|---|---|---|
 | GET | `/api/admin/events/pending` | Admin |
 | PATCH | `/api/admin/events/:id/approve` | Admin |
 | PATCH | `/api/admin/events/:id/reject` | Admin |
@@ -159,7 +159,7 @@ New events require administrator approval before becoming publicly available.
 ### Bookings and Tickets
 
 | Method | Endpoint | Access |
-   
+|---|---|---|
 | POST | `/api/bookings` | Attendee |
 | GET | `/api/bookings/my` | Attendee |
 | GET | `/api/bookings/organizer` | Organizer |
