@@ -209,6 +209,16 @@ EventHub uses:
 - Ticket verification marks a ticket as used to prevent subsequent successful verification.
 - MongoDB Atlas is used for database storage.
 
+## Problem Statement & Solution
+
+## Problem Statement
+Managing events and ticket bookings can be challenging due to poor event organization, unauthorized event listings, ticket overbooking, duplicate ticket usage, and difficulties tracking attendee bookings.
+
+## Solution
+EventHub provides a backend REST API that helps address these challenges by allowing organizers to create and manage events, administrators to review and approve events, and attendees to browse approved events and book tickets.
+
+The system also implements JWT authentication, role-based access control, input validation, ticket availability checks, unique ticket codes, and ticket verification to make event management and ticket booking more organized and secure.
+
 ## Author
 
 **Chima Emmanuel Emenike**
